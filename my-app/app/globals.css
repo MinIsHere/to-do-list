@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #f4f7f6;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* --- LOGIN SCREEN OPTIMIZATION --- */
+.login-container {
+  display: flex;
+  width: 950px;
+  height: 600px;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.banner {
+  flex: 1;
+  background: #0c0c0c url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000') center/cover;
+  padding: 45px;
+  color: white;
+}
+
+.form-section {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 360px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  position: relative;
+
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+}
+
+.view-password {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #888;
+  font-size: 18px;
+}
+
+.btn-main {
+  width: 100%;
+  padding: 16px;
+  background-color: #ffcc33;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-main:hover {
+  background-color: #f7c325;
+}
+
+/* --- DASHBOARD 3-COLUMN OPTIMIZATION --- */
+.dashboard-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  background: white;
+}
+
+/* Cột 1: Sidebar */
+.sidebar {
+  width: 260px;
+  background: #f8f9fa;
+  padding: 30px 20px;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.nav-section ul {
+  list-style: none;
+}
+
+.nav-section li {
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.nav-section li.active {
+  background: #ebebeb;
+  font-weight: 600;
+}
+
+.count {
+  margin-left: auto;
+  background: #ddd;
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+/* Cột 2: Main Content */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  background: #fff;
+}
+
+.main-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.task-badge {
+  border: 1px solid #ddd;
+  padding: 5px 15px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.add-task-box input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  background: #fdfdfd;
+  margin-bottom: 20px;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #f5f5f5;
+  cursor: pointer;
+  gap: 12px;
+}
+
+.active-task {
+  background: #fff9e6;
+  border-left: 4px solid #ffcc33;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+/* Cột 3: Detail Panel */
+.detail-panel {
+  width: 350px;
+  background: #fcfcfc;
+  padding: 30px;
+  border-left: 1px solid #eee;
+}
+
+.edit-field {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+textarea.edit-field {
+  height: 120px;
+  resize: none;
+}
+
+.btn-save {
+  background: #ffcc33;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn-delete {
+  background: #f1f1f1;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.btn-logout {
+  margin-top: auto;
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-align: left;
+  color: #888;
+}
